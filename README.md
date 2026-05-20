@@ -1,6 +1,6 @@
 # Hey, I'm Oriol Nieto 👋
 
-Full-Stack Developer based in Lleida, Spain.
+Developer based in Lleida, Spain.
 Building real products, not just tutorials.
 Open to remote roles in the Netherlands & Europe.
 
@@ -12,8 +12,7 @@ Next.js 15 · Supabase · Tailwind CSS · Vercel · TypeScript
 
 ## 🛠 Tech Stack
 
-**Frontend:** Next.js · React · Flutter · Tailwind CSS · TypeScript  
-**Backend:** Node.js · SQL Server · PostgreSQL · Supabase  
+**Backend:** SQL Server · PostgreSQL · Supabase  
 **Mobile:** Flutter · Firebase · Dart  
 **Tools:** Git · Figma · Docker · Vercel · Adobe Photoshop  
 **ERP:** Ahora ERP · Odoo · SAP basics  
