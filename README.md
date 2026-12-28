@@ -1,28 +1,27 @@
-# Hey, I'm Oriol Nieto 👋
+# Hi, I'm Oriol Nieto
 
-Developer based in Lleida, Spain.
-Building real products, not just tutorials.
-Open to remote roles in the Netherlands & Europe.
+I'm a software developer based in Lleida, Spain. I build web applications and internal tools, with a focus on backend development and business systems.
 
-## 🚀 What I'm building
+[LinkedIn](https://www.linkedin.com/in/oriol-nieto) · [Email](mailto:oriolnietobusiness@gmail.com) · Catalan, Spanish and English (C1)
 
-**[PagesosLleida.cat](https://pagesoslleida.cat)** — Agrotech marketplace connecting local farmers 
-with buyers in Lleida. Built and launched in production.
-Next.js 15 · Supabase · Tailwind CSS · Vercel · TypeScript
+## Projects in use
 
-## 🛠 Tech Stack
+### [Nivell Digital](https://nivelldigital.cat) · Exam preparation
 
-**Backend:** SQL Server · PostgreSQL · Supabase  
-**Mobile:** Flutter · Firebase · Dart  
-**Tools:** Git · Figma · Docker · Vercel · Adobe Photoshop  
-**ERP:** Ahora ERP · Odoo · SAP basics  
+With AI assistance, I built a subscription platform for people preparing for Catalonia’s ACTIC digital skills exam. Learners can practise with 1,360 activities, take timed mock exams and revisit questions they got wrong. I integrated Stripe for annual subscriptions. The platform now has paying customers.
 
-## 📜 Certifications
+### Paddockify · Internal time tracking
 
-- AWS Cloud Quest: Cloud Practitioner — Amazon Web Services
-- EF SET English C1 Advanced
-- Scrum Fundamentals Certified (SFC)
+During my internship, I helped adapt Kimai to our team’s time-tracking workflow. I relied heavily on AI to write the code for two plugins that extend Kimai without changing its core. The team now uses the system to log working hours.
 
-## 📫 Contact
+### [PagesosLleida](https://pagesoslleida.cat) · Local marketplace
 
-[LinkedIn](https://linkedin.com/in/oriolnieto) · oriolnietobusiness@gmail.com
+I launched a local marketplace where farmers in Lleida can list produce and connect with buyers. I used AI to help build the site and managed its deployment on Vercel.
+
+## Background and current focus
+
+My first internship involved SQL Server, Ahora 5 ERP and point-of-sale systems. I'm now learning how to build and test REST APIs with Java and Spring Boot.
+
+I hold a higher vocational diploma in Multiplatform Application Development (DAM) and expect to finish Web Application Development (DAW) in June 2027.
+
+**Open to junior backend and full-stack roles in Lleida or remote from Spain.**
